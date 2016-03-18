@@ -9,4 +9,5 @@ Welcome to the jonathan-server wiki!
 - [[Auth]]
 - [[User]]
 - [[Group]]
+- [[Join]]
 - [[Payment]]
