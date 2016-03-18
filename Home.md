@@ -7,5 +7,6 @@ Welcome to the jonathan-server wiki!
 
 ### Routes
 - [[Auth]]
+- [[User]]
 - [[Group]]
 - [[Payment]]
