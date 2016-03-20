@@ -1,7 +1,7 @@
 # Join
 - POST /group/join
 
-## POST /group/:groupId/join
+## POST /group/join
 ### `Parameters`
 - name
 
