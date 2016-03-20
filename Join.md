@@ -2,14 +2,11 @@
 - POST /group/join
 
 ## POST /group/join
-### `Parameters`
-- name
-
 ### `request`
 
 ```
 {
-    "userId": "dlfajoeij0489u20"
+    "name": "hakaba"
 }
 ```
 
@@ -39,9 +36,4 @@
     }
   }
 }
-```
-
-### Example
-```
-/api/v1/group/join?name=hakaba
 ```
