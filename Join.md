@@ -1,7 +1,10 @@
-# Group
-- POST /group/:groupId/join
+# Join
+- POST /group/join
 
 ## POST /group/:groupId/join
+### `Parameters`
+- name
+
 ### `request`
 
 ```
@@ -36,4 +39,9 @@
     }
   }
 }
+```
+
+### Example
+```
+/api/v1/group/join?name=hakaba
 ```
